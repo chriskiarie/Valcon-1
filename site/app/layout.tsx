@@ -37,7 +37,7 @@ const textFont = Arimo({
 
 const siteContent = getSite();
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://valcon-1.vercel.app";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://valconair.co.ke";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -54,10 +54,10 @@ export const metadata: Metadata = {
     template: `%s | ${siteContent.name}`,
   },
   description: siteContent.description,
-  // Keep the demo out of search engines. Flip both to true at launch.
+  alternates: { canonical: "./" },
   robots: {
-    index: false,
-    follow: false,
+    index: true,
+    follow: true,
   },
 };
 

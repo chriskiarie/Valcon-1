@@ -87,28 +87,6 @@ export default function RootLayout({
             __html: "document.documentElement.classList.add('js');",
           }}
         />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Airline",
-              name: "Valcon Air Solutions",
-              alternateName: "Valcon Air",
-              url: SITE_URL,
-              logo: `${SITE_URL}/images/brand/valcon-icon.png`,
-              image: `${SITE_URL}/og.png`,
-              email: site.email,
-              telephone: site.phoneTel,
-              address: {
-                "@type": "PostalAddress",
-                streetAddress: "Skyward Express Building, 4th Floor, Wilson Airport",
-                addressLocality: "Nairobi",
-                addressCountry: "KE",
-              },
-            }),
-          }}
-        />
         <a className="skip-link" href="#main">
           Skip to content
         </a>
